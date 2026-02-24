@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For You 💖</title>
+    <!-- Use Fredoka font for a fun, playful look -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Fake Loading Screen -->
+    <div id="loading-screen">
+        <div class="spinner"></div>
+        <p class="loading-text">Scanning heart compatibility...<br><span id="loading-percent">0</span>% match detected.
+        </p>
+    </div>
+
+    <!-- Error Popup for clicking NO -->
+    <div id="error-popup" class="hidden">
+        <div class="popup-content">
+            <h2>Error 404 🚨</h2>
+            <p>Wrong Answer Detected</p>
+            <button id="close-popup" class="btn primary-btn">Try Again</button>
+        </div>
+    </div>
+
+    <!-- Celebration Screen for clicking YES -->
+    <div id="celebration-screen" class="hidden">
+        <canvas id="confetti-canvas"></canvas>
+        <div class="celebration-content">
+            <h1 class="bounce">Congratulations 🎉</h1>
+            <p class="subtitle">You just got my heart.</p>
+            <div class="achievement">
+                <div class="badge">🏆</div>
+                <div class="achievement-text">
+                    <span class="achievement-title">Achievement Unlocked</span>
+                    <span class="achievement-desc">"Best Decision 2026"</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content wrapper for sections -->
+    <main id="main-content" class="hidden">
+
+        <!-- Section 1: Landing -->
+        <section id="landing" class="section">
+            <div class="container">
+                <h1 class="wobble">🚨 IMPORTANT ANNOUNCEMENT 🚨<br><span class="smaller">Please read carefully.</span>
+                </h1>
+                <p class="sub-text fade-in-up">This message is for a very special human being.</p>
+                <button id="btn-continue" class="btn primary-btn pulse">Continue at your own risk 😌</button>
+            </div>
+        </section>
+
+        <!-- Section 2: Investigation -->
+        <section id="investigation" class="section">
+            <div class="container">
+                <div class="typing-container">
+                    <p class="type-line" id="line1">After careful research…</p>
+                    <p class="type-line" id="line2">After analyzing your smile…</p>
+                    <p class="type-line" id="line3">After multiple overthinking sessions at 2AM…</p>
+                    <p class="type-line" id="line4">I have reached a conclusion.</p>
+                </div>
+
+                <h1 id="conclusion-text" class="hidden title-large">I kinda like you. 😳</h1>
+
+                <div id="counter-container" class="hidden">
+                    <p class="counter-text">Number of times I thought about you today: <span
+                            id="thought-counter">0</span></p>
+                </div>
+
+                <button id="btn-question" class="btn primary-btn hidden">Proceed to Question</button>
+            </div>
+        </section>
+
+        <!-- Section 3: The Question -->
+        <section id="question" class="section">
+            <div class="container">
+                <h1 class="shake-text">So… will you go out with me?</h1>
+                <div class="buttons-wrapper">
+                    <button id="btn-yes" class="btn yes-btn">💚 YES</button>
+                    <!-- NO button needs a container to jump around freely if not fixed -->
+                    <button id="btn-no" class="btn no-btn">💀 NO</button>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
